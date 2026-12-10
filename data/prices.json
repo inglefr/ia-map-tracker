@@ -3,30 +3,30 @@
   "quotes": {
     "synopsys": {
       "available": true,
-      "price": 448.3,
-      "previousClose": 419.81,
-      "changePct": 6.79,
+      "price": 441.9,
+      "previousClose": 457.33,
+      "changePct": -3.37,
       "currency": "USD"
     },
     "cadence": {
       "available": true,
-      "price": 311,
-      "previousClose": 307,
-      "changePct": 1.3,
+      "price": 297.5,
+      "previousClose": 311.87,
+      "changePct": -4.61,
       "currency": "USD"
     },
     "siemens_eda": {
       "available": true,
-      "price": 267.05,
-      "previousClose": 264.95,
-      "changePct": 0.79,
+      "price": 265.8,
+      "previousClose": 267.05,
+      "changePct": -0.47,
       "currency": "EUR"
     },
     "arm": {
       "available": true,
-      "price": 157.34,
-      "previousClose": 153.43,
-      "changePct": 2.55,
+      "price": 155.28,
+      "previousClose": 161.14,
+      "changePct": -3.64,
       "currency": "USD"
     },
     "riscv": {
@@ -35,44 +35,44 @@
     },
     "nvidia": {
       "available": true,
-      "price": 131.97,
-      "previousClose": 129.86,
-      "changePct": 1.62,
+      "price": 126.71,
+      "previousClose": 132.82,
+      "changePct": -4.6,
       "currency": "USD"
     },
     "amd": {
       "available": true,
-      "price": 432.92,
-      "previousClose": 418.96,
-      "changePct": 3.33,
+      "price": 416.57,
+      "previousClose": 437.85,
+      "changePct": -4.86,
       "currency": "USD"
     },
     "asml": {
       "available": true,
-      "price": 1306.13,
-      "previousClose": 1329.57,
-      "changePct": -1.76,
+      "price": 1260.33,
+      "previousClose": 1309.24,
+      "changePct": -3.74,
       "currency": "USD"
     },
     "nikon": {
       "available": true,
-      "price": 1580,
-      "previousClose": 1587,
-      "changePct": -0.44,
+      "price": 1582,
+      "previousClose": 1590,
+      "changePct": -0.5,
       "currency": "JPY"
     },
     "canon": {
       "available": true,
-      "price": 5052,
-      "previousClose": 5100,
-      "changePct": -0.94,
+      "price": 5061,
+      "previousClose": 5010,
+      "changePct": 1.02,
       "currency": "JPY"
     },
     "tsmc": {
       "available": true,
-      "price": 337.79,
-      "previousClose": 337.64,
-      "changePct": 0.04,
+      "price": 325.89,
+      "previousClose": 341.43,
+      "changePct": -4.55,
       "currency": "USD"
     },
     "samsung": {
@@ -99,30 +99,30 @@
     },
     "shinetsu": {
       "available": true,
-      "price": 5749,
-      "previousClose": 5707,
-      "changePct": 0.74,
+      "price": 5720,
+      "previousClose": 5783,
+      "changePct": -1.09,
       "currency": "JPY"
     },
     "sumco": {
       "available": true,
-      "price": 2211,
-      "previousClose": 2220,
-      "changePct": -0.41,
+      "price": 2240,
+      "previousClose": 2286.5,
+      "changePct": -2.03,
       "currency": "JPY"
     },
     "siltronic": {
       "available": true,
-      "price": 49.5,
-      "previousClose": 49.58,
-      "changePct": -0.16,
+      "price": 48.92,
+      "previousClose": 49.5,
+      "changePct": -1.17,
       "currency": "EUR"
     },
     "tok": {
       "available": true,
-      "price": 7129,
-      "previousClose": 7126,
-      "changePct": 0.04,
+      "price": 7293,
+      "previousClose": 7392,
+      "changePct": -1.34,
       "currency": "JPY"
     },
     "jsr": {
@@ -131,30 +131,30 @@
     },
     "skhynix": {
       "available": true,
-      "price": 1229000,
-      "previousClose": 1234000,
-      "changePct": -0.41,
+      "price": 1268000,
+      "previousClose": 1270000,
+      "changePct": -0.16,
       "currency": "KRW"
     },
     "micron": {
       "available": true,
-      "price": 729.04,
-      "previousClose": 665.15,
-      "changePct": 9.61,
+      "price": 724.35,
+      "previousClose": 739.08,
+      "changePct": -1.99,
       "currency": "USD"
     },
     "unimicron": {
       "available": true,
-      "price": 670,
-      "previousClose": 710,
-      "changePct": -5.63,
+      "price": 671,
+      "previousClose": 677,
+      "changePct": -0.89,
       "currency": "TWD"
     },
     "ibiden": {
       "available": true,
-      "price": 5728,
-      "previousClose": 5805,
-      "changePct": -1.33,
+      "price": 5874,
+      "previousClose": 5917,
+      "changePct": -0.73,
       "currency": "JPY"
     },
     "shinko": {
@@ -163,65 +163,65 @@
     },
     "advantest": {
       "available": true,
-      "price": 26760,
-      "previousClose": 27780,
-      "changePct": -3.67,
+      "price": 27015,
+      "previousClose": 28035,
+      "changePct": -3.64,
       "currency": "JPY"
     },
     "technoprobe": {
       "available": true,
-      "price": 18.34,
-      "previousClose": 18.45,
-      "changePct": -0.6,
+      "price": 18.27,
+      "previousClose": 18.34,
+      "changePct": -0.38,
       "currency": "EUR"
     },
     "foxconn": {
       "available": true,
-      "price": 215.5,
-      "previousClose": 214,
-      "changePct": 0.7,
+      "price": 213,
+      "previousClose": 217,
+      "changePct": -1.84,
       "currency": "TWD"
     },
     "quanta": {
       "available": true,
-      "price": 268.5,
-      "previousClose": 262,
-      "changePct": 2.48,
+      "price": 268,
+      "previousClose": 266.5,
+      "changePct": 0.56,
       "currency": "TWD"
     },
     "wistron": {
       "available": true,
-      "price": 155.5,
-      "previousClose": 157,
-      "changePct": -0.96,
+      "price": 156.5,
+      "previousClose": 159,
+      "changePct": -1.57,
       "currency": "TWD"
     },
     "schneider": {
       "available": true,
-      "price": 229.9,
-      "previousClose": 226.85,
-      "changePct": 1.34,
+      "price": 228.55,
+      "previousClose": 229.9,
+      "changePct": -0.59,
       "currency": "EUR"
     },
     "siemensenergy": {
       "available": true,
-      "price": 128.7,
-      "previousClose": 126.48,
-      "changePct": 1.76,
+      "price": 125.34,
+      "previousClose": 128.7,
+      "changePct": -2.61,
       "currency": "EUR"
     },
     "infineon": {
       "available": true,
-      "price": 46.23,
-      "previousClose": 45.76,
-      "changePct": 1.01,
+      "price": 45.59,
+      "previousClose": 46.22,
+      "changePct": -1.36,
       "currency": "EUR"
     },
     "asmi": {
       "available": true,
-      "price": 611.6,
-      "previousClose": 626.2,
-      "changePct": -2.33,
+      "price": 607.2,
+      "previousClose": 611.6,
+      "changePct": -0.72,
       "currency": "EUR"
     },
     "soitec": {
@@ -247,51 +247,51 @@
     },
     "besi": {
       "available": true,
-      "price": 135.1,
-      "previousClose": 139.95,
-      "changePct": -3.47,
+      "price": 134.7,
+      "previousClose": 135.1,
+      "changePct": -0.3,
       "currency": "EUR"
     },
     "amazon": {
       "available": true,
-      "price": 258.1,
-      "previousClose": 259.43,
-      "changePct": -0.51,
+      "price": 250.07,
+      "previousClose": 257.55,
+      "changePct": -2.9,
       "currency": "USD"
     },
     "google": {
       "available": true,
-      "price": 282.67,
-      "previousClose": 284.55,
-      "changePct": -0.66,
+      "price": 271.58,
+      "previousClose": 282.54,
+      "changePct": -3.88,
       "currency": "USD"
     },
     "meta": {
       "available": true,
-      "price": 648.59,
-      "previousClose": 660.62,
-      "changePct": -1.82,
+      "price": 647.49,
+      "previousClose": 651.17,
+      "changePct": -0.57,
       "currency": "USD"
     },
     "microsoft": {
       "available": true,
-      "price": 459.16,
-      "previousClose": 476.88,
-      "changePct": -3.72,
+      "price": 441.89,
+      "previousClose": 457.89,
+      "changePct": -3.49,
       "currency": "USD"
     },
     "oracle": {
       "available": true,
-      "price": 99.3,
-      "previousClose": 97.18,
-      "changePct": 2.18,
+      "price": 97.12,
+      "previousClose": 99.35,
+      "changePct": -2.24,
       "currency": "USD"
     },
     "coreweave": {
       "available": true,
-      "price": 46.95,
-      "previousClose": 44.87,
-      "changePct": 4.64,
+      "price": 44.6,
+      "previousClose": 46.94,
+      "changePct": -4.99,
       "currency": "USD"
     },
     "melexis": {
@@ -359,9 +359,9 @@
     },
     "sap": {
       "available": true,
-      "price": 193.22,
-      "previousClose": 190.94,
-      "changePct": 1.19,
+      "price": 186.6,
+      "previousClose": 193.22,
+      "changePct": -3.43,
       "currency": "EUR"
     },
     "dassault": {
@@ -455,93 +455,93 @@
     },
     "broadcom": {
       "available": true,
-      "price": 313.28,
-      "previousClose": 312.04,
-      "changePct": 0.4,
+      "price": 326.6,
+      "previousClose": 316.37,
+      "changePct": 3.23,
       "currency": "USD"
     },
     "marvell": {
       "available": true,
-      "price": 150.78,
-      "previousClose": 146.79,
-      "changePct": 2.71,
+      "price": 147.86,
+      "previousClose": 153.88,
+      "changePct": -3.91,
       "currency": "USD"
     },
     "intel_design": {
       "available": true,
-      "price": 56.1,
-      "previousClose": 55.35,
-      "changePct": 1.36,
+      "price": 54.36,
+      "previousClose": 57.55,
+      "changePct": -5.54,
       "currency": "USD"
     },
     "qualcomm": {
       "available": true,
-      "price": 158.53,
-      "previousClose": 156.7,
-      "changePct": 1.17,
+      "price": 154.56,
+      "previousClose": 160.97,
+      "changePct": -3.99,
       "currency": "USD"
     },
     "mpwr": {
       "available": true,
-      "price": 1335.75,
-      "previousClose": 1299.29,
-      "changePct": 2.81,
+      "price": 1308.82,
+      "previousClose": 1357.8,
+      "changePct": -3.61,
       "currency": "USD"
     },
     "amat": {
       "available": true,
-      "price": 316.85,
-      "previousClose": 316.38,
-      "changePct": 0.15,
+      "price": 302.44,
+      "previousClose": 325.98,
+      "changePct": -7.22,
       "currency": "USD"
     },
     "lrcx": {
       "available": true,
-      "price": 188,
-      "previousClose": 188.97,
-      "changePct": -0.51,
+      "price": 180.96,
+      "previousClose": 191.72,
+      "changePct": -5.61,
       "currency": "USD"
     },
     "klac": {
       "available": true,
-      "price": 139.82,
-      "previousClose": 139.71,
-      "changePct": 0.08,
+      "price": 137.56,
+      "previousClose": 143.6,
+      "changePct": -4.2,
       "currency": "USD"
     },
     "onto": {
       "available": true,
-      "price": 176.6,
-      "previousClose": 178.71,
-      "changePct": -1.18,
+      "price": 169.44,
+      "previousClose": 180.4,
+      "changePct": -6.07,
       "currency": "USD"
     },
     "samsung_foundry": {
       "available": true,
-      "price": 182400,
-      "previousClose": 185500,
-      "changePct": -1.67,
+      "price": 186900,
+      "previousClose": 187000,
+      "changePct": -0.05,
       "currency": "KRW"
     },
     "intel_foundry": {
       "available": true,
-      "price": 56.1,
-      "previousClose": 55.35,
-      "changePct": 1.36,
+      "price": 54.36,
+      "previousClose": 57.55,
+      "changePct": -5.54,
       "currency": "USD"
     },
     "globalfoundries": {
       "available": true,
-      "price": 38.21,
-      "previousClose": 37.29,
-      "changePct": 2.47,
+      "price": 36.86,
+      "previousClose": 38.64,
+      "changePct": -4.61,
       "currency": "USD"
     },
     "umc": {
       "available": true,
-      "price": 13.42,
-      "previousClose": 13.34,
-      "changePct": 0.6,
+      "price": 13.14,
+      "previousClose": 13.63,
+      "changePct": -3.56,
       "currency": "USD"
     },
     "stmicro": {
@@ -551,142 +551,142 @@
     },
     "samsung_hbm": {
       "available": true,
-      "price": 182400,
-      "previousClose": 185500,
-      "changePct": -1.67,
+      "price": 186900,
+      "previousClose": 187000,
+      "changePct": -0.05,
       "currency": "KRW"
     },
     "wdc": {
       "available": true,
-      "price": 305.16,
-      "previousClose": 298.52,
-      "changePct": 2.22,
+      "price": 299.65,
+      "previousClose": 315.12,
+      "changePct": -4.91,
       "currency": "USD"
     },
     "stx": {
       "available": true,
-      "price": 525.37,
-      "previousClose": 513.79,
-      "changePct": 2.25,
+      "price": 509.87,
+      "previousClose": 537.92,
+      "changePct": -5.21,
       "currency": "USD"
     },
     "tsmc_cowos": {
       "available": true,
-      "price": 337.79,
-      "previousClose": 337.64,
-      "changePct": 0.04,
+      "price": 325.89,
+      "previousClose": 341.43,
+      "changePct": -4.55,
       "currency": "USD"
     },
     "ase": {
       "available": true,
-      "price": 32.21,
-      "previousClose": 32.07,
-      "changePct": 0.44,
+      "price": 31.52,
+      "previousClose": 32.98,
+      "changePct": -4.43,
       "currency": "USD"
     },
     "amkor": {
       "available": true,
-      "price": 31.32,
-      "previousClose": 31.57,
-      "changePct": -0.81,
+      "price": 30.48,
+      "previousClose": 32.03,
+      "changePct": -4.84,
       "currency": "USD"
     },
     "hpe": {
       "available": true,
-      "price": 47.41,
-      "previousClose": 47.18,
-      "changePct": 0.49,
+      "price": 44.22,
+      "previousClose": 47.15,
+      "changePct": -6.22,
       "currency": "USD"
     },
     "dell": {
       "available": true,
-      "price": 350.72,
-      "previousClose": 341.99,
-      "changePct": 2.55,
+      "price": 332.73,
+      "previousClose": 354.01,
+      "changePct": -6.01,
       "currency": "USD"
     },
     "smci": {
       "available": true,
-      "price": 23.43,
-      "previousClose": 22.34,
-      "changePct": 4.9,
+      "price": 22.84,
+      "previousClose": 23.87,
+      "changePct": -4.33,
       "currency": "USD"
     },
     "ibm": {
       "available": true,
-      "price": 285.14,
-      "previousClose": 286.19,
-      "changePct": -0.37,
+      "price": 277.81,
+      "previousClose": 283.59,
+      "changePct": -2.04,
       "currency": "USD"
     },
     "ntap": {
       "available": true,
-      "price": 180.08,
-      "previousClose": 176.27,
-      "changePct": 2.16,
+      "price": 174.43,
+      "previousClose": 180.82,
+      "changePct": -3.54,
       "currency": "USD"
     },
     "eaton": {
       "available": true,
-      "price": 332.49,
-      "previousClose": 329.02,
-      "changePct": 1.05,
+      "price": 322.57,
+      "previousClose": 336.56,
+      "changePct": -4.16,
       "currency": "USD"
     },
     "nextera": {
       "available": true,
-      "price": 84.68,
-      "previousClose": 85.39,
-      "changePct": -0.83,
+      "price": 82.62,
+      "previousClose": 84.91,
+      "changePct": -2.7,
       "currency": "USD"
     },
     "vistra": {
       "available": true,
-      "price": 132.65,
-      "previousClose": 131.05,
-      "changePct": 1.22,
+      "price": 131.67,
+      "previousClose": 137.04,
+      "changePct": -3.92,
       "currency": "USD"
     },
     "cameco": {
       "available": true,
-      "price": 65.1,
-      "previousClose": 65.38,
-      "changePct": -0.43,
+      "price": 62.95,
+      "previousClose": 65.91,
+      "changePct": -4.48,
       "currency": "USD"
     },
     "liqtech": {
       "available": true,
-      "price": 0.18,
-      "previousClose": 0.18,
-      "changePct": -0.22,
+      "price": 0.19,
+      "previousClose": 0.17,
+      "changePct": 9.41,
       "currency": "USD"
     },
     "gitlab": {
       "available": true,
-      "price": 53.92,
-      "previousClose": 57.64,
-      "changePct": -6.45,
+      "price": 50.52,
+      "previousClose": 53.12,
+      "changePct": -4.89,
       "currency": "USD"
     },
     "snowflake": {
       "available": true,
-      "price": 293.11,
-      "previousClose": 298.28,
-      "changePct": -1.73,
+      "price": 282.23,
+      "previousClose": 292.24,
+      "changePct": -3.43,
       "currency": "USD"
     },
     "cisco": {
       "available": true,
-      "price": 119.81,
-      "previousClose": 117.01,
-      "changePct": 2.39,
+      "price": 116.76,
+      "previousClose": 120.57,
+      "changePct": -3.16,
       "currency": "USD"
     },
     "arista": {
       "available": true,
-      "price": 194.14,
-      "previousClose": 193.62,
-      "changePct": 0.27,
+      "price": 189.52,
+      "previousClose": 195,
+      "changePct": -2.81,
       "currency": "USD"
     },
     "infinera": {
@@ -696,23 +696,23 @@
     },
     "ciena": {
       "available": true,
-      "price": 265.39,
-      "previousClose": 263.74,
-      "changePct": 0.63,
+      "price": 229.89,
+      "previousClose": 264.25,
+      "changePct": -13,
       "currency": "USD"
     },
     "equinix": {
       "available": true,
-      "price": 1008.81,
-      "previousClose": 993.56,
-      "changePct": 1.53,
+      "price": 986.15,
+      "previousClose": 1015.58,
+      "changePct": -2.9,
       "currency": "USD"
     },
     "digitalrealty": {
       "available": true,
-      "price": 168.25,
-      "previousClose": 166.61,
-      "changePct": 0.98,
+      "price": 162.97,
+      "previousClose": 170.56,
+      "changePct": -4.45,
       "currency": "USD"
     },
     "cyrusone": {
@@ -721,72 +721,72 @@
     },
     "ironmountain": {
       "available": true,
-      "price": 105.96,
-      "previousClose": 105.18,
-      "changePct": 0.74,
+      "price": 102.91,
+      "previousClose": 106.7,
+      "changePct": -3.56,
       "currency": "USD"
     },
     "vertiv": {
       "available": true,
-      "price": 183.49,
-      "previousClose": 178.85,
-      "changePct": 2.59,
+      "price": 171.22,
+      "previousClose": 185.03,
+      "changePct": -7.47,
       "currency": "USD"
     },
     "c3ai": {
       "available": true,
-      "price": 5.74,
-      "previousClose": 5.85,
-      "changePct": -1.9,
+      "price": 5.39,
+      "previousClose": 5.65,
+      "changePct": -4.51,
       "currency": "USD"
     },
     "bigbearai": {
       "available": true,
-      "price": 1.77,
-      "previousClose": 1.77,
-      "changePct": 0.28,
+      "price": 1.76,
+      "previousClose": 1.8,
+      "changePct": -2.28,
       "currency": "USD"
     },
     "palantir": {
       "available": true,
-      "price": 187.72,
-      "previousClose": 184.42,
-      "changePct": 1.79,
+      "price": 181.6,
+      "previousClose": 188.41,
+      "changePct": -3.61,
       "currency": "USD"
     },
     "soundhound": {
       "available": true,
-      "price": 2.8,
-      "previousClose": 2.82,
-      "changePct": -0.71,
+      "price": 2.67,
+      "previousClose": 2.85,
+      "changePct": -6.32,
       "currency": "USD"
     },
     "apple": {
       "available": true,
-      "price": 351.38,
-      "previousClose": 354.05,
-      "changePct": -0.75,
+      "price": 342.02,
+      "previousClose": 352.27,
+      "changePct": -2.91,
       "currency": "USD"
     },
     "mongodb": {
       "available": true,
-      "price": 270.5,
-      "previousClose": 268.58,
-      "changePct": 0.71,
+      "price": 260.42,
+      "previousClose": 270.65,
+      "changePct": -3.78,
       "currency": "USD"
     },
     "elastic": {
       "available": true,
-      "price": 83.63,
-      "previousClose": 84.84,
-      "changePct": -1.43,
+      "price": 79.31,
+      "previousClose": 83.66,
+      "changePct": -5.2,
       "currency": "USD"
     },
     "datadog": {
       "available": true,
-      "price": 185.77,
-      "previousClose": 188.88,
-      "changePct": -1.65,
+      "price": 176.03,
+      "previousClose": 184.83,
+      "changePct": -4.76,
       "currency": "USD"
     },
     "splunk": {
@@ -795,79 +795,79 @@
     },
     "veeva": {
       "available": true,
-      "price": 275.74,
-      "previousClose": 279.52,
-      "changePct": -1.35,
+      "price": 271.13,
+      "previousClose": 276.22,
+      "changePct": -1.84,
       "currency": "USD"
     },
     "crowdstrike": {
       "available": true,
-      "price": 249.07,
-      "previousClose": 257.23,
-      "changePct": -3.17,
+      "price": 234.9,
+      "previousClose": 246.37,
+      "changePct": -4.66,
       "currency": "USD"
     },
     "paloalto": {
       "available": true,
-      "price": 458.68,
-      "previousClose": 471.11,
-      "changePct": -2.64,
+      "price": 439.63,
+      "previousClose": 455.87,
+      "changePct": -3.56,
       "currency": "USD"
     },
     "sentinelone": {
       "available": true,
-      "price": 32.31,
-      "previousClose": 33.68,
-      "changePct": -4.07,
+      "price": 32.13,
+      "previousClose": 32.11,
+      "changePct": 0.08,
       "currency": "USD"
     },
     "zscaler": {
       "available": true,
-      "price": 277.55,
-      "previousClose": 287.36,
-      "changePct": -3.42,
+      "price": 261.71,
+      "previousClose": 275.07,
+      "changePct": -4.86,
       "currency": "USD"
     },
     "fortinet": {
       "available": true,
-      "price": 177.8,
-      "previousClose": 184.56,
-      "changePct": -3.66,
+      "price": 171.53,
+      "previousClose": 175.81,
+      "changePct": -2.43,
       "currency": "USD"
     },
     "intuitivesurgical": {
       "available": true,
-      "price": 422.56,
-      "previousClose": 423.17,
-      "changePct": -0.15,
+      "price": 395.77,
+      "previousClose": 412.63,
+      "changePct": -4.09,
       "currency": "USD"
     },
     "recursion": {
       "available": true,
-      "price": 3.14,
+      "price": 2.88,
       "previousClose": 3.12,
-      "changePct": 0.64,
+      "changePct": -7.56,
       "currency": "USD"
     },
     "schrodinger": {
       "available": true,
-      "price": 24.14,
-      "previousClose": 24.39,
-      "changePct": -1.05,
+      "price": 23.19,
+      "previousClose": 23.66,
+      "changePct": -1.99,
       "currency": "USD"
     },
     "novocure": {
       "available": true,
-      "price": 12.36,
-      "previousClose": 12.37,
-      "changePct": -0.08,
+      "price": 11.85,
+      "previousClose": 12.06,
+      "changePct": -1.78,
       "currency": "USD"
     },
     "illumina": {
       "available": true,
-      "price": 212.71,
-      "previousClose": 215.36,
-      "changePct": -1.23,
+      "price": 203.18,
+      "previousClose": 211.94,
+      "changePct": -4.13,
       "currency": "USD"
     },
     "exscientia": {
@@ -876,51 +876,51 @@
     },
     "tesla": {
       "available": true,
-      "price": 355.44,
-      "previousClose": 364.7,
-      "changePct": -2.54,
+      "price": 347.67,
+      "previousClose": 349.02,
+      "changePct": -0.39,
       "currency": "USD"
     },
     "mobileye": {
       "available": true,
-      "price": 4.36,
-      "previousClose": 4.25,
-      "changePct": 2.47,
+      "price": 4.29,
+      "previousClose": 4.35,
+      "changePct": -1.26,
       "currency": "USD"
     },
     "luminar": {
       "available": true,
-      "price": 28.34,
-      "previousClose": 27.96,
-      "changePct": 1.36,
+      "price": 27.68,
+      "previousClose": 28.79,
+      "changePct": -3.87,
       "currency": "USD"
     },
     "ouster": {
       "available": true,
-      "price": 29.06,
-      "previousClose": 28.94,
-      "changePct": 0.41,
+      "price": 27.91,
+      "previousClose": 29.71,
+      "changePct": -6.04,
       "currency": "USD"
     },
     "fanuc": {
       "available": true,
-      "price": 17.59,
-      "previousClose": 17.51,
-      "changePct": 0.46,
+      "price": 16.85,
+      "previousClose": 17.66,
+      "changePct": -4.59,
       "currency": "USD"
     },
     "abb": {
       "available": true,
-      "price": 81.3,
-      "previousClose": 81.86,
-      "changePct": -0.68,
+      "price": 79.3,
+      "previousClose": 81.72,
+      "changePct": -2.96,
       "currency": "USD"
     },
     "rockwell": {
       "available": true,
-      "price": 393.06,
-      "previousClose": 394.23,
-      "changePct": -0.3,
+      "price": 385.44,
+      "previousClose": 399.31,
+      "changePct": -3.47,
       "currency": "USD"
     },
     "irobot": {
@@ -930,114 +930,114 @@
     },
     "teradyne": {
       "available": true,
-      "price": 222.54,
-      "previousClose": 221.44,
-      "changePct": 0.5,
+      "price": 215.48,
+      "previousClose": 228.66,
+      "changePct": -5.76,
       "currency": "USD"
     },
     "coinbase": {
       "available": true,
-      "price": 108.05,
-      "previousClose": 98.67,
-      "changePct": 9.51,
+      "price": 100.81,
+      "previousClose": 107.39,
+      "changePct": -6.13,
       "currency": "USD"
     },
     "robinhood": {
       "available": true,
-      "price": 72.13,
-      "previousClose": 69.38,
-      "changePct": 3.96,
+      "price": 70.07,
+      "previousClose": 74.35,
+      "changePct": -5.76,
       "currency": "USD"
     },
     "msci": {
       "available": true,
-      "price": 664.21,
-      "previousClose": 665.2,
-      "changePct": -0.15,
+      "price": 650.85,
+      "previousClose": 662.56,
+      "changePct": -1.77,
       "currency": "USD"
     },
     "ice": {
       "available": true,
-      "price": 183.93,
-      "previousClose": 181.1,
-      "changePct": 1.56,
+      "price": 181.19,
+      "previousClose": 184.09,
+      "changePct": -1.58,
       "currency": "USD"
     },
     "nasdaq": {
       "available": true,
-      "price": 115.92,
-      "previousClose": 116.02,
-      "changePct": -0.08,
+      "price": 112.64,
+      "previousClose": 115.96,
+      "changePct": -2.87,
       "currency": "USD"
     },
     "visa": {
       "available": true,
-      "price": 439.62,
-      "previousClose": 437.47,
-      "changePct": 0.49,
+      "price": 429.58,
+      "previousClose": 439.72,
+      "changePct": -2.31,
       "currency": "USD"
     },
     "lockheed": {
       "available": true,
-      "price": 621.61,
-      "previousClose": 623.01,
-      "changePct": -0.22,
+      "price": 620.98,
+      "previousClose": 621.81,
+      "changePct": -0.13,
       "currency": "USD"
     },
     "northrop": {
       "available": true,
-      "price": 571.79,
-      "previousClose": 573.85,
-      "changePct": -0.36,
+      "price": 575.45,
+      "previousClose": 572.13,
+      "changePct": 0.58,
       "currency": "USD"
     },
     "leidos": {
       "available": true,
-      "price": 142.26,
-      "previousClose": 142.33,
-      "changePct": -0.05,
+      "price": 142.8,
+      "previousClose": 142.39,
+      "changePct": 0.29,
       "currency": "USD"
     },
     "boozallen": {
       "available": true,
-      "price": 109.17,
-      "previousClose": 109.2,
-      "changePct": -0.03,
+      "price": 109.77,
+      "previousClose": 107.71,
+      "changePct": 1.91,
       "currency": "USD"
     },
     "salesforce": {
       "available": true,
-      "price": 177.51,
-      "previousClose": 183.38,
-      "changePct": -3.2,
+      "price": 169.1,
+      "previousClose": 174.77,
+      "changePct": -3.24,
       "currency": "USD"
     },
     "servicenow": {
       "available": true,
-      "price": 84.94,
-      "previousClose": 86.17,
-      "changePct": -1.42,
+      "price": 80.34,
+      "previousClose": 83.98,
+      "changePct": -4.33,
       "currency": "USD"
     },
     "workday": {
       "available": true,
-      "price": 173.8,
-      "previousClose": 176.4,
-      "changePct": -1.47,
+      "price": 165.72,
+      "previousClose": 172.24,
+      "changePct": -3.79,
       "currency": "USD"
     },
     "adobe": {
       "available": true,
-      "price": 211.21,
-      "previousClose": 220.58,
-      "changePct": -4.25,
+      "price": 201.56,
+      "previousClose": 208.1,
+      "changePct": -3.15,
       "currency": "USD"
     },
     "intuit": {
       "available": true,
-      "price": 285.58,
-      "previousClose": 283,
-      "changePct": 0.91,
+      "price": 278.5,
+      "previousClose": 284.44,
+      "changePct": -2.09,
       "currency": "USD"
     },
     "verint": {
@@ -1047,26 +1047,26 @@
     },
     "nice": {
       "available": true,
-      "price": 91.73,
-      "previousClose": 89.23,
-      "changePct": 2.8,
+      "price": 87.03,
+      "previousClose": 90.84,
+      "changePct": -4.19,
       "currency": "USD"
     },
     "taketwo": {
       "available": true,
-      "price": 240.75,
-      "previousClose": 237.24,
-      "changePct": 1.48,
+      "price": 226.15,
+      "previousClose": 240.51,
+      "changePct": -5.97,
       "currency": "USD"
     },
     "unity": {
       "available": true,
-      "price": 53.06,
-      "previousClose": 52.31,
-      "changePct": 1.43,
+      "price": 52.83,
+      "previousClose": 54.15,
+      "changePct": -2.44,
       "currency": "USD"
     }
   },
-  "updatedAtLevel1": "2026-12-09T18:42:33.830Z",
-  "updatedAtLevel2": "2026-12-09T18:42:33.830Z"
+  "updatedAtLevel1": "2026-12-10T20:37:18.220Z",
+  "updatedAtLevel2": "2026-12-10T20:37:18.220Z"
 }
