@@ -17,9 +17,9 @@
     },
     "siemens_eda": {
       "available": true,
-      "price": 263.55,
-      "previousClose": 259.7,
-      "changePct": 1.48,
+      "price": 263.35,
+      "previousClose": 263.55,
+      "changePct": -0.08,
       "currency": "EUR"
     },
     "arm": {
@@ -56,16 +56,16 @@
     },
     "nikon": {
       "available": true,
-      "price": 1622.5,
-      "previousClose": 1616.5,
-      "changePct": 0.37,
+      "price": 1704,
+      "previousClose": 1622.5,
+      "changePct": 5.02,
       "currency": "JPY"
     },
     "canon": {
       "available": true,
-      "price": 5059,
-      "previousClose": 5031,
-      "changePct": 0.56,
+      "price": 5044,
+      "previousClose": 5059,
+      "changePct": -0.3,
       "currency": "JPY"
     },
     "tsmc": {
@@ -99,30 +99,30 @@
     },
     "shinetsu": {
       "available": true,
-      "price": 5483,
-      "previousClose": 5512,
-      "changePct": -0.53,
+      "price": 5508,
+      "previousClose": 5483,
+      "changePct": 0.46,
       "currency": "JPY"
     },
     "sumco": {
       "available": true,
-      "price": 2320.5,
-      "previousClose": 2353,
-      "changePct": -1.38,
+      "price": 2298,
+      "previousClose": 2320.5,
+      "changePct": -0.97,
       "currency": "JPY"
     },
     "siltronic": {
       "available": true,
-      "price": 49.34,
-      "previousClose": 49.78,
-      "changePct": -0.88,
+      "price": 49.88,
+      "previousClose": 49.34,
+      "changePct": 1.09,
       "currency": "EUR"
     },
     "tok": {
       "available": true,
-      "price": 7249,
-      "previousClose": 7400,
-      "changePct": -2.04,
+      "price": 7254,
+      "previousClose": 7249,
+      "changePct": 0.07,
       "currency": "JPY"
     },
     "jsr": {
@@ -131,9 +131,9 @@
     },
     "skhynix": {
       "available": true,
-      "price": 1178000,
-      "previousClose": 1177000,
-      "changePct": 0.08,
+      "price": 1134000,
+      "previousClose": 1178000,
+      "changePct": -3.74,
       "currency": "KRW"
     },
     "micron": {
@@ -145,16 +145,16 @@
     },
     "unimicron": {
       "available": true,
-      "price": 561,
-      "previousClose": 532,
-      "changePct": 5.45,
+      "price": 553,
+      "previousClose": 561,
+      "changePct": -1.43,
       "currency": "TWD"
     },
     "ibiden": {
       "available": true,
-      "price": 5499,
-      "previousClose": 5624,
-      "changePct": -2.22,
+      "price": 5464,
+      "previousClose": 5499,
+      "changePct": -0.64,
       "currency": "JPY"
     },
     "shinko": {
@@ -163,65 +163,65 @@
     },
     "advantest": {
       "available": true,
-      "price": 26625,
-      "previousClose": 27225,
-      "changePct": -2.2,
+      "price": 26340,
+      "previousClose": 26625,
+      "changePct": -1.07,
       "currency": "JPY"
     },
     "technoprobe": {
       "available": true,
       "price": 19.71,
-      "previousClose": 19.69,
-      "changePct": 0.1,
+      "previousClose": 19.71,
+      "changePct": 0,
       "currency": "EUR"
     },
     "foxconn": {
       "available": true,
-      "price": 225,
-      "previousClose": 219.5,
-      "changePct": 2.51,
+      "price": 223,
+      "previousClose": 225,
+      "changePct": -0.89,
       "currency": "TWD"
     },
     "quanta": {
       "available": true,
-      "price": 296,
-      "previousClose": 289.5,
-      "changePct": 2.25,
+      "price": 295.5,
+      "previousClose": 296,
+      "changePct": -0.17,
       "currency": "TWD"
     },
     "wistron": {
       "available": true,
-      "price": 147,
-      "previousClose": 143.5,
-      "changePct": 2.44,
+      "price": 146.5,
+      "previousClose": 147,
+      "changePct": -0.34,
       "currency": "TWD"
     },
     "schneider": {
       "available": true,
-      "price": 235.85,
+      "price": 235.35,
       "previousClose": 235.85,
-      "changePct": 0,
+      "changePct": -0.21,
       "currency": "EUR"
     },
     "siemensenergy": {
       "available": true,
-      "price": 136.84,
-      "previousClose": 132.7,
-      "changePct": 3.12,
+      "price": 137.1,
+      "previousClose": 136.84,
+      "changePct": 0.19,
       "currency": "EUR"
     },
     "infineon": {
       "available": true,
-      "price": 49.22,
-      "previousClose": 48.67,
-      "changePct": 1.12,
+      "price": 48.99,
+      "previousClose": 49.22,
+      "changePct": -0.47,
       "currency": "EUR"
     },
     "asmi": {
       "available": true,
-      "price": 623.2,
-      "previousClose": 617.2,
-      "changePct": 0.97,
+      "price": 618.6,
+      "previousClose": 623.2,
+      "changePct": -0.74,
       "currency": "EUR"
     },
     "soitec": {
@@ -247,9 +247,9 @@
     },
     "besi": {
       "available": true,
-      "price": 140.5,
-      "previousClose": 138.2,
-      "changePct": 1.66,
+      "price": 140.15,
+      "previousClose": 140.5,
+      "changePct": -0.25,
       "currency": "EUR"
     },
     "amazon": {
@@ -359,9 +359,9 @@
     },
     "sap": {
       "available": true,
-      "price": 189.72,
-      "previousClose": 187.48,
-      "changePct": 1.19,
+      "price": 191.04,
+      "previousClose": 189.72,
+      "changePct": 0.7,
       "currency": "EUR"
     },
     "dassault": {
@@ -518,9 +518,9 @@
     },
     "samsung_foundry": {
       "available": true,
-      "price": 183700,
-      "previousClose": 180800,
-      "changePct": 1.6,
+      "price": 178700,
+      "previousClose": 183700,
+      "changePct": -2.72,
       "currency": "KRW"
     },
     "intel_foundry": {
@@ -551,9 +551,9 @@
     },
     "samsung_hbm": {
       "available": true,
-      "price": 183700,
-      "previousClose": 180800,
-      "changePct": 1.6,
+      "price": 178700,
+      "previousClose": 183700,
+      "changePct": -2.72,
       "currency": "KRW"
     },
     "wdc": {
@@ -1067,6 +1067,6 @@
       "currency": "USD"
     }
   },
-  "updatedAtLevel1": "2026-12-25T11:57:58.717Z",
-  "updatedAtLevel2": "2026-12-25T11:57:58.717Z"
+  "updatedAtLevel1": "2026-12-28T13:56:38.690Z",
+  "updatedAtLevel2": "2026-12-28T13:56:38.690Z"
 }
